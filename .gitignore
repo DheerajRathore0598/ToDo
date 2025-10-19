@@ -1,0 +1,63 @@
+# ==========================================
+# Eclipse IDE .gitignore
+# ==========================================
+
+# Eclipse project files
+.classpath
+.project
+.settings/
+
+# Build output directories
+bin/
+target/
+build/
+
+# IDE-specific metadata
+.recommenders/
+.loadpath
+
+# Annotation processing cache
+.factorypath
+
+# Working sets and task tags
+.task-tags
+
+# Launch configurations
+*.launch
+
+# Temporary files
+tmp/
+*.tmp
+
+# Logs
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Package archives
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Backup or generated files
+*.bak
+*.swp
+
+# Maven / Gradle build systems
+.mvn/
+.gradle/
+
+# IntelliJ or VS Code (if used in parallel)
+.idea/
+.vscode/
+*.iml
+out/
+
+# Virtual machine crash logs
+hs_err_pid*
+replay_pid*
